@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Union Bank of India – Complete Services Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0D1B2A;
+  --navy-light: #162539;
+  --navy-mid: #1E3554;
+  --gold: #C9A84C;
+  --gold-light: #E8C97A;
+  --gold-pale: rgba(201,168,76,0.08);
+  --accent: #1E6DBF;
+  --accent-light: #3D8EE8;
+  --white: #FFFFFF;
+  --off-white: #F4F7FB;
+  --gray: #8892A0;
+  --text: #1A2535;
+  --border: rgba(201,168,76,0.18);
+  --border-light: rgba(0,0,0,0.07);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Sora',sans-serif;background:var(--white);color:var(--text);overflow-x:hidden;}
+::-webkit-scrollbar{width:5px;height:5px;}
+::-webkit-scrollbar-track{background:var(--navy);}
+::-webkit-scrollbar-thumb{background:rgba(201,168,76,0.35);border-radius:3px;}
+
+/* ─── NAV ─── */
+nav{position:fixed;top:0;width:100%;z-index:1000;background:rgba(13,27,42,0.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--border);height:68px;display:flex;align-items:center;padding:0 5%;justify-content:space-between;}
+.nav-logo{display:flex;align-items:center;gap:12px;}
+.logo-mark{width:40px;height:40px;background:linear-gradient(135deg,var(--gold),var(--gold-light));border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:19px;color:var(--navy);flex-shrink:0;}
+.brand-name{font-family:'Cormorant Garamond',serif;font-size:15px;font-weight:600;color:var(--white);line-height:1.2;}
+.brand-sub{font-size:10px;color:var(--gold);letter-spacing:2.5px;text-transform:uppercase;}
+.nav-links{display:flex;gap:24px;list-style:none;}
+.nav-links a{color:rgba(255,255,255,0.6);text-decoration:none;font-size:12.5px;font-weight:500;transition:color .2s;letter-spacing:.3px;}
+.nav-links a:hover{color:var(--gold);}
+.nav-toll{font-size:12px;color:var(--gold);background:rgba(201,168,76,0.1);border:1px solid var(--border);border-radius:8px;padding:7px 14px;letter-spacing:.3px;white-space:nowrap;}
+
+/* ─── HERO ─── */
+.hero{min-height:100vh;background:var(--navy);position:relative;display:flex;align-items:center;padding:100px 5% 80px;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 20% 50%,rgba(30,109,191,0.14) 0%,transparent 60%),radial-gradient(ellipse 50% 50% at 82% 18%,rgba(201,168,76,0.08) 0%,transparent 50%);}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(201,168,76,0.035) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,0.035) 1px,transparent 1px);background-size:64px 64px;}
+.hero-glow{position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(30,109,191,0.12) 0%,transparent 70%);top:50%;left:15%;transform:translate(-50%,-50%);pointer-events:none;}
+.hero-content{position:relative;z-index:2;max-width:660px;}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.3);border-radius:100px;padding:6px 18px;font-size:11px;color:var(--gold);letter-spacing:2px;text-transform:uppercase;margin-bottom:32px;animation:fadeUp .6s ease both;}
+.hero-badge-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);animation:blink 2s infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:.25;}}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(44px,6.5vw,76px);font-weight:600;color:var(--white);line-height:1.08;margin-bottom:24px;animation:fadeUp .6s .1s ease both;}
+.hero h1 em{color:var(--gold);font-style:italic;}
+.hero p{font-size:15.5px;color:rgba(255,255,255,0.55);line-height:1.9;margin-bottom:44px;max-width:520px;animation:fadeUp .6s .2s ease both;}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;animation:fadeUp .6s .3s ease both;}
+.hero-stats{position:absolute;right:5%;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:20px;z-index:2;animation:fadeRight .8s .4s ease both;}
+.stat-card{background:rgba(255,255,255,0.04);border:1px solid rgba(201,168,76,0.14);border-radius:18px;padding:22px 30px;backdrop-filter:blur(12px);text-align:right;}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:38px;font-weight:700;color:var(--gold);line-height:1;}
+.stat-lbl{font-size:11px;color:rgba(255,255,255,0.4);letter-spacing:1.2px;text-transform:uppercase;margin-top:4px;}
+
+/* ─── BUTTONS ─── */
+.btn-primary{padding:13px 30px;background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--navy);border:none;border-radius:9px;font-size:13.5px;font-weight:600;cursor:pointer;font-family:'Sora',sans-serif;letter-spacing:.3px;transition:all .3s;text-decoration:none;display:inline-flex;align-items:center;gap:8px;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(201,168,76,0.4);}
+.btn-outline{padding:13px 30px;background:transparent;color:var(--white);border:1px solid rgba(255,255,255,0.2);border-radius:9px;font-size:13.5px;font-weight:500;cursor:pointer;font-family:'Sora',sans-serif;transition:all .3s;text-decoration:none;display:inline-flex;align-items:center;gap:8px;}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold);}
+.btn-navy{padding:13px 30px;background:var(--navy);color:var(--white);border:none;border-radius:9px;font-size:13.5px;font-weight:600;cursor:pointer;font-family:'Sora',sans-serif;letter-spacing:.3px;transition:all .3s;text-decoration:none;display:inline-flex;align-items:center;gap:8px;}
+.btn-navy:hover{background:var(--navy-mid);transform:translateY(-2px);}
+
+/* ─── SERVICE NAV BAR ─── */
+.srv-nav{background:var(--navy-light);border-bottom:1px solid var(--border);padding:0 5%;position:sticky;top:68px;z-index:500;}
+.srv-nav-inner{display:flex;overflow-x:auto;gap:0;-webkit-overflow-scrolling:touch;}
+.srv-nav-inner::-webkit-scrollbar{height:0;}
+.srv-tab{padding:17px 22px;color:rgba(255,255,255,0.45);font-size:12.5px;font-weight:500;cursor:pointer;white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s;letter-spacing:.3px;}
+.srv-tab:hover,.srv-tab.active{color:var(--gold);border-bottom-color:var(--gold);}
+
+/* ─── SECTION BASE ─── */
+section{padding:96px 5%;}
+.s-label{font-size:11px;font-weight:600;letter-spacing:3.5px;text-transform:uppercase;color:var(--gold);margin-bottom:10px;}
+.s-title{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4vw,52px);font-weight:600;color:var(--navy);line-height:1.2;margin-bottom:14px;}
+.s-title-light{color:var(--white);}
+.s-desc{font-size:15px;color:var(--gray);line-height:1.85;max-width:540px;margin-bottom:52px;}
+.s-desc-light{color:rgba(255,255,255,0.45);}
+
+/* ─── SERVICES GRID ─── */
+#services{background:var(--off-white);}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+@media(max-width:900px){.svc-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:600px){.svc-grid{grid-template-columns:1fr;}}
+.svc-card{background:var(--white);border-radius:22px;padding:34px;border:1px solid var(--border-light);cursor:pointer;transition:all .35s;position:relative;overflow:hidden;text-decoration:none;display:block;}
+.svc-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--accent-light));transform:scaleX(0);transform-origin:left;transition:transform .35s;}
+.svc-card:hover::after{transform:scaleX(1);}
+.svc-card:hover{transform:translateY(-7px);box-shadow:0 24px 64px rgba(0,0,0,0.09);}
+.svc-ico{width:54px;height:54px;border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:22px;}
+.ico-blue{background:rgba(30,109,191,0.1);}
+.ico-gold{background:rgba(201,168,76,0.12);}
+.ico-green{background:rgba(34,197,94,0.1);}
+.ico-purple{background:rgba(147,51,234,0.1);}
+.ico-red{background:rgba(239,68,68,0.1);}
+.ico-teal{background:rgba(20,184,166,0.1);}
+.svc-card h3{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600;color:var(--navy);margin-bottom:9px;}
+.svc-card p{font-size:13.5px;color:var(--gray);line-height:1.75;margin-bottom:18px;}
+.svc-link{font-size:12.5px;font-weight:600;color:var(--accent);display:flex;align-items:center;gap:5px;}
+
+/* ─── ACCOUNT SECTION ─── */
+#account{background:var(--white);}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;}
+@media(max-width:900px){.two-col{grid-template-columns:1fr;gap:40px;}}
+.req-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px;}
+@media(max-width:600px){.req-grid{grid-template-columns:1fr;}}
+.req-item{display:flex;align-items:flex-start;gap:14px;padding:22px;background:var(--off-white);border-radius:14px;border:1px solid var(--border-light);}
+.req-ico{width:42px;height:42px;border-radius:11px;background:var(--navy);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;}
+.req-item h4{font-size:14px;font-weight:600;color:var(--navy);margin-bottom:3px;}
+.req-item p{font-size:12.5px;color:var(--gray);line-height:1.6;}
+.steps{list-style:none;display:flex;flex-direction:column;gap:14px;}
+.step{display:flex;align-items:flex-start;gap:18px;padding:19px 22px;background:var(--off-white);border-radius:13px;border-left:3px solid var(--gold);transition:background .2s;}
+.step:hover{background:rgba(201,168,76,0.05);}
+.step-n{width:30px;height:30px;border-radius:50%;background:var(--navy);color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.step h4{font-size:14px;font-weight:600;color:var(--navy);margin-bottom:3px;}
+.step p{font-size:12.5px;color:var(--gray);line-height:1.6;}
+
+/* ─── IBANKING ─── */
+#ibanking{background:var(--navy);position:relative;overflow:hidden;}
+#ibanking::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 90% 10%,rgba(30,109,191,0.18) 0%,transparent 55%),radial-gradient(ellipse 40% 40% at 10% 90%,rgba(201,168,76,0.09) 0%,transparent 50%);pointer-events:none;}
+.access-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:44px;}
+@media(max-width:700px){.access-grid{grid-template-columns:1fr;}}
+.acc-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.09);border-radius:22px;padding:30px;backdrop-filter:blur(12px);transition:all .3s;}
+.acc-card:hover{background:rgba(255,255,255,0.08);border-color:var(--gold);}
+.acc-card h3{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--gold);margin-bottom:11px;}
+.acc-card p{font-size:13.5px;color:rgba(255,255,255,0.55);line-height:1.75;}
+.acc-feats{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:8px;}
+.acc-feats li{font-size:13px;color:rgba(255,255,255,0.45);display:flex;align-items:center;gap:8px;}
+.acc-feats li::before{content:'✓';color:var(--gold);font-weight:700;}
+.ib-reqs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:40px;}
+@media(max-width:600px){.ib-reqs{grid-template-columns:1fr;}}
+.ib-req{display:flex;align-items:flex-start;gap:14px;padding:20px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.09);border-radius:13px;}
+.ib-req h4{font-size:14px;font-weight:600;color:var(--white);margin-bottom:3px;}
+.ib-req p{font-size:12.5px;color:rgba(255,255,255,0.45);line-height:1.6;}
+
+/* ─── IFSC ─── */
+#ifsc{background:var(--off-white);}
+.ifsc-wrap{max-width:700px;}
+.search-box{background:var(--white);border-radius:22px;padding:34px;border:1px solid var(--border-light);box-shadow:0 6px 32px rgba(0,0,0,0.07);margin-bottom:24px;}
+.tabs-sw{display:flex;gap:0;background:var(--off-white);border-radius:11px;padding:4px;margin-bottom:28px;}
+.tab-sw{flex:1;padding:10px;text-align:center;font-size:12.5px;font-weight:500;color:var(--gray);cursor:pointer;border-radius:8px;transition:all .2s;font-family:'Sora',sans-serif;}
+.tab-sw.active{background:var(--navy);color:var(--white);}
+.f-grp{margin-bottom:18px;}
+.f-lbl{display:block;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--gray);margin-bottom:8px;}
+.f-inp{width:100%;padding:13px 17px;border:1.5px solid rgba(0,0,0,0.1);border-radius:10px;font-size:14.5px;font-family:'Sora',sans-serif;background:var(--white);color:var(--navy);transition:border-color .2s;outline:none;}
+.f-inp:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(30,109,191,0.1);}
+.ifsc-result{background:var(--navy);border-radius:18px;padding:28px;display:none;}
+.ifsc-result.show{display:block;animation:fadeUp .4s ease;}
+.ifsc-code{font-family:'Courier New',monospace;font-size:24px;font-weight:700;color:var(--gold);letter-spacing:4px;}
+.ifsc-dg{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px;}
+.ifsc-d{background:rgba(255,255,255,0.05);border-radius:10px;padding:13px 16px;}
+.ifsc-d .k{font-size:10px;color:rgba(255,255,255,0.35);letter-spacing:1.2px;text-transform:uppercase;margin-bottom:3px;}
+.ifsc-d .v{font-size:13.5px;color:var(--white);font-weight:500;}
+.err-box{background:rgba(239,68,68,0.08);border:1px solid rgba(239,68,68,0.25);border-radius:14px;padding:18px;color:#FCA5A5;font-size:13.5px;margin-top:16px;display:none;}
+
+/* ─── BALANCE ─── */
+#balance{background:var(--white);}
+.bal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+@media(max-width:900px){.bal-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:520px){.bal-grid{grid-template-columns:1fr;}}
+.bal-card{background:var(--off-white);border-radius:20px;padding:28px;text-align:center;border:2px solid transparent;transition:all .3s;}
+.bal-card:hover{border-color:var(--gold);background:rgba(201,168,76,0.03);transform:translateY(-5px);}
+.bal-ico{font-size:38px;margin-bottom:14px;display:block;}
+.bal-card h4{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600;color:var(--navy);margin-bottom:8px;}
+.bal-card p{font-size:13px;color:var(--gray);line-height:1.7;margin-bottom:12px;}
+.bal-tag{font-family:'Courier New',monospace;font-size:14px;font-weight:700;color:var(--accent);background:rgba(30,109,191,0.08);padding:6px 14px;border-radius:7px;display:inline-block;}
+
+/* ─── LOANS ─── */
+#loans{background:var(--off-white);}
+.loans-layout{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:start;}
+@media(max-width:960px){.loans-layout{grid-template-columns:1fr;gap:36px;}}
+.loan-list{display:flex;flex-direction:column;gap:11px;}
+.loan-row{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;background:var(--white);border-radius:14px;border:1px solid var(--border-light);cursor:pointer;transition:all .2s;}
+.loan-row:hover,.loan-row.active{border-color:var(--gold);background:rgba(201,168,76,0.03);}
+.lr-left{display:flex;align-items:center;gap:13px;}
+.lr-ico{font-size:22px;}
+.lr-name{font-size:14.5px;font-weight:600;color:var(--navy);}
+.lr-rate{font-size:12px;color:var(--gray);margin-top:2px;}
+.lr-arr{font-size:13px;color:var(--gray);transition:transform .2s;}
+.loan-row.active .lr-arr{color:var(--gold);transform:rotate(90deg);}
+.emi-calc{background:var(--white);border-radius:26px;padding:34px;border:1px solid var(--border-light);box-shadow:0 10px 48px rgba(0,0,0,0.09);position:sticky;top:160px;}
+.emi-calc h3{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:var(--navy);margin-bottom:26px;}
+.sl-grp{margin-bottom:22px;}
+.sl-lbl{display:flex;justify-content:space-between;font-size:13px;font-weight:600;color:var(--navy);margin-bottom:10px;}
+.sl-val{color:var(--accent);}
+input[type=range]{width:100%;height:4px;background:#E0E9F5;border-radius:2px;outline:none;cursor:pointer;-webkit-appearance:none;}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:var(--navy);border:3px solid var(--gold);cursor:pointer;}
+.emi-out{background:var(--navy);border-radius:18px;padding:26px;margin-top:26px;text-align:center;}
+.emi-val{font-family:'Cormorant Garamond',serif;font-size:44px;font-weight:700;color:var(--gold);line-height:1;}
+.emi-lbl{font-size:11px;color:rgba(255,255,255,0.4);letter-spacing:1.2px;text-transform:uppercase;margin-top:6px;margin-bottom:20px;}
+.emi-bk{display:grid;grid-template-columns:1fr 1fr;gap:11px;}
+.emi-bk-i{background:rgba(255,255,255,0.05);border-radius:10px;padding:13px;}
+.emi-bk-i .bk-k{font-size:10px;color:rgba(255,255,255,0.35);text-transform:uppercase;letter-spacing:.9px;}
+.emi-bk-i .bk-v{font-size:16px;font-weight:600;color:var(--white);margin-top:2px;}
+
+/* ─── BRANCHES ─── */
+#branches{background:var(--navy);position:relative;overflow:hidden;}
+#branches::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 50% 70% at 80% 50%,rgba(30,109,191,0.12) 0%,transparent 55%);pointer-events:none;}
+.branch-srch{display:flex;gap:12px;margin-bottom:38px;}
+.branch-srch .f-inp{background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);color:var(--white);flex:1;}
+.branch-srch .f-inp::placeholder{color:rgba(255,255,255,0.28);}
+.branch-srch .f-inp:focus{border-color:var(--gold);background:rgba(255,255,255,0.07);}
+.br-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px;}
+.br-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.07);border-radius:20px;padding:24px;backdrop-filter:blur(12px);transition:all .3s;position:relative;}
+.br-card:hover{border-color:rgba(201,168,76,0.4);background:rgba(255,255,255,0.07);}
+.br-card-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:13px;}
+.br-badge{font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;padding:4px 10px;border-radius:100px;}
+.br-badge.branch{background:rgba(30,109,191,0.22);color:#78BAFF;}
+.br-badge.atm{background:rgba(34,197,94,0.2);color:#4ADE80;}
+.br-open{font-size:11px;color:#4ADE80;display:flex;align-items:center;gap:5px;}
+.br-name{font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:var(--white);margin-bottom:6px;}
+.br-addr{font-size:12.5px;color:rgba(255,255,255,0.45);line-height:1.65;margin-bottom:12px;}
+.br-hrs{font-size:12px;color:var(--gold);display:flex;align-items:center;gap:6px;}
+.br-ifsc{font-size:11px;font-family:'Courier New',monospace;color:rgba(255,255,255,0.3);margin-top:8px;letter-spacing:1px;}
+
+/* ─── CONTACT STRIP ─── */
+.cta-strip{background:linear-gradient(135deg,var(--navy-mid),var(--navy));padding:80px 5%;text-align:center;border-top:1px solid var(--border);}
+.cta-strip h2{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4vw,52px);color:var(--white);margin-bottom:14px;}
+.cta-strip p{font-size:15px;color:rgba(255,255,255,0.5);margin-bottom:36px;}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+.phone-chip{background:rgba(201,168,76,0.1);border:1px solid var(--border);border-radius:12px;padding:10px 22px;color:var(--gold);font-size:14px;font-weight:600;letter-spacing:.3px;}
+
+/* ─── FOOTER ─── */
+footer{background:#060D17;padding:60px 5% 36px;border-top:1px solid rgba(201,168,76,0.08);}
+.ft-grid{display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr;gap:48px;margin-bottom:44px;}
+@media(max-width:800px){.ft-grid{grid-template-columns:1fr 1fr;gap:32px;}}
+@media(max-width:500px){.ft-grid{grid-template-columns:1fr;}}
+.ft-brand p{font-size:13px;color:rgba(255,255,255,0.35);line-height:1.85;margin-top:14px;max-width:280px;}
+.ft-col h4{font-size:10.5px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:18px;}
+.ft-col ul{list-style:none;display:flex;flex-direction:column;gap:9px;}
+.ft-col ul li a{font-size:13px;color:rgba(255,255,255,0.38);text-decoration:none;transition:color .2s;}
+.ft-col ul li a:hover{color:rgba(255,255,255,0.75);}
+.ft-bot{display:flex;justify-content:space-between;align-items:center;padding-top:22px;border-top:1px solid rgba(255,255,255,0.05);}
+.ft-bot p{font-size:12px;color:rgba(255,255,255,0.25);}
+
+/* ─── TOAST ─── */
+.toast{position:fixed;bottom:28px;right:28px;background:var(--navy);color:var(--white);padding:13px 22px;border-radius:12px;font-size:13.5px;border-left:3px solid var(--gold);z-index:9999;transform:translateY(80px);opacity:0;transition:all .3s cubic-bezier(.16,1,.3,1);}
+.toast.show{transform:translateY(0);opacity:1;}
+
+/* ─── LOADER ─── */
+.spinner{width:20px;height:20px;border:2px solid rgba(255,255,255,0.2);border-top-color:var(--gold);border-radius:50%;animation:spin .7s linear infinite;display:inline-block;vertical-align:middle;}
+@keyframes spin{to{transform:rotate(360deg);}}
+
+/* ─── REVEAL ─── */
+.reveal{opacity:0;transform:translateY(28px);transition:all .7s cubic-bezier(.16,1,.3,1);}
+.reveal.visible{opacity:1;transform:translateY(0);}
+
+/* ─── ANIMATIONS ─── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:translateY(0);}}
+@keyframes fadeRight{from{opacity:0;transform:translateX(22px);}to{opacity:1;transform:translateX(0);}}
+
+/* ─── MOBILE ─── */
+@media(max-width:768px){
+  .hero-stats{display:none;}
+  .nav-links{display:none;}
+  .nav-toll{display:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- ══════ NAV ══════ -->
+<nav>
+  <div class="nav-logo">
+    <div class="logo-mark">UB</div>
+    <div>
+      <div class="brand-name">Union Bank of India</div>
+      <div class="brand-sub">Services Guide</div>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#account">Account</a></li>
+    <li><a href="#ibanking">Internet Banking</a></li>
+    <li><a href="#ifsc">IFSC</a></li>
+    <li><a href="#loans">Loans</a></li>
+    <li><a href="#branches">Branches</a></li>
+  </ul>
+  <div class="nav-toll">📞 Toll Free: 1800-222-244</div>
+</nav>
+
+<!-- ══════ HERO ══════ -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="hero-badge-dot"></span>Kurnool · Andhra Pradesh Region</div>
+    <h1>Your Complete<br><em>Banking Guide</em></h1>
+    <p>Everything you need about Union Bank of India services — open accounts, look up IFSC codes, calculate EMIs, and find branches near you. All in one place.</p>
+    <div class="hero-cta">
+      <a href="#ifsc" class="btn-primary">🔍 IFSC Lookup</a>
+      <a href="#loans" class="btn-outline">💰 EMI Calculator</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat-card"><div class="stat-num">120M+</div><div class="stat-lbl">Customers</div></div>
+    <div class="stat-card"><div class="stat-num">8,700+</div><div class="stat-lbl">Branches</div></div>
+    <div class="stat-card"><div class="stat-num">11,000+</div><div class="stat-lbl">ATMs India</div></div>
+  </div>
+</section>
+
+<!-- ══════ SERVICE TABS ══════ -->
+<div class="srv-nav">
+  <div class="srv-nav-inner">
+    <div class="srv-tab active" onclick="srvTab(this,'#services')">Overview</div>
+    <div class="srv-tab" onclick="srvTab(this,'#account')">Open Account</div>
+    <div class="srv-tab" onclick="srvTab(this,'#ibanking')">Internet Banking</div>
+    <div class="srv-tab" onclick="srvTab(this,'#ifsc')">IFSC Lookup</div>
+    <div class="srv-tab" onclick="srvTab(this,'#balance')">Balance Check</div>
+    <div class="srv-tab" onclick="srvTab(this,'#loans')">Loans & EMI</div>
+    <div class="srv-tab" onclick="srvTab(this,'#branches')">Branches & ATMs</div>
+  </div>
+</div>
+
+<!-- ══════ SERVICES OVERVIEW ══════ -->
+<section id="services">
+  <div class="s-label">All Services</div>
+  <h2 class="s-title">What Can We<br>Help You With?</h2>
+  <p class="s-desc">Quick access to all Union Bank of India digital and branch services — right here.</p>
+  <div class="svc-grid reveal">
+    <a href="#account" class="svc-card">
+      <div class="svc-ico ico-blue">🏦</div>
+      <h3>Open Savings Account</h3>
+      <p>Open your account online with Aadhaar & PAN. Zero-balance options with complete digital KYC.</p>
+      <div class="svc-link">Get started →</div>
+    </a>
+    <a href="#ibanking" class="svc-card">
+      <div class="svc-ico ico-gold">💻</div>
+      <h3>Internet Banking</h3>
+      <p>Self-register for View-Only or full Transaction access. Manage your finances 24/7 from anywhere.</p>
+      <div class="svc-link">Learn more →</div>
+    </a>
+    <a href="#ifsc" class="svc-card">
+      <div class="svc-ico ico-green">🔍</div>
+      <h3>IFSC Code Lookup</h3>
+      <p>Find any Union Bank IFSC code instantly. Search by IFSC or by branch name and city.</p>
+      <div class="svc-link">Search IFSC →</div>
+    </a>
+    <a href="#balance" class="svc-card">
+      <div class="svc-ico ico-purple">📱</div>
+      <h3>Balance Check</h3>
+      <p>Missed call, mobile app, internet banking, or ATM — 6 quick ways to check your balance.</p>
+      <div class="svc-link">See methods →</div>
+    </a>
+    <a href="#loans" class="svc-card">
+      <div class="svc-ico ico-red">💰</div>
+      <h3>Loans & EMI Calculator</h3>
+      <p>Home, personal, education, gold, vehicle & MSME loans. Calculate your EMI in real time.</p>
+      <div class="svc-link">Calculate EMI →</div>
+    </a>
+    <a href="#branches" class="svc-card">
+      <div class="svc-ico ico-teal">📍</div>
+      <h3>Branches & ATMs</h3>
+      <p>Find Union Bank branches and ATMs across Kurnool and Andhra Pradesh with hours and details.</p>
+      <div class="svc-link">Find nearby →</div>
+    </a>
+  </div>
+</section>
+
+<!-- ══════ OPEN ACCOUNT ══════ -->
+<section id="account">
+  <div class="two-col">
+    <div>
+      <div class="s-label">Service 01</div>
+      <h2 class="s-title">Open a Savings Account</h2>
+      <p class="s-desc" style="margin-bottom:28px;">Start banking online — no branch visit needed. Complete your KYC digitally in minutes.</p>
+      <div class="req-grid reveal">
+        <div class="req-item">
+          <div class="req-ico">🪪</div>
+          <div><h4>Aadhaar Card</h4><p>Must be linked to your active mobile number for OTP eKYC</p></div>
+        </div>
+        <div class="req-item">
+          <div class="req-ico">🗂️</div>
+          <div><h4>PAN Card</h4><p>Required for tax purposes and identity verification</p></div>
+        </div>
+        <div class="req-item">
+          <div class="req-ico">📱</div>
+          <div><h4>Mobile Number</h4><p>Linked to Aadhaar for OTP-based KYC process</p></div>
+        </div>
+        <div class="req-item">
+          <div class="req-ico">📸</div>
+          <div><h4>Live Photo / Selfie</h4><p>For biometric and video KYC verification</p></div>
+        </div>
+      </div>
+      <a href="https://www.unionbankofindia.bank.in/en/listing/online-account-opening" target="_blank" class="btn-navy" style="display:inline-flex;">Open Account Online ↗</a>
+    </div>
+    <div>
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--navy);margin-bottom:22px;font-style:italic;">Step-by-Step Process</h3>
+      <ol class="steps reveal">
+        <li class="step"><div class="step-n">1</div><div><h4>Visit the Official Portal</h4><p>Go to unionbankofindia.bank.in → click "Online Account Opening"</p></div></li>
+        <li class="step"><div class="step-n">2</div><div><h4>Enter Aadhaar & PAN</h4><p>Provide your 12-digit Aadhaar and PAN for identity verification</p></div></li>
+        <li class="step"><div class="step-n">3</div><div><h4>OTP Verification</h4><p>Verify your Aadhaar-linked mobile number using OTP from UIDAI</p></div></li>
+        <li class="step"><div class="step-n">4</div><div><h4>Complete Video KYC</h4><p>A bank officer will verify your identity via a short video call</p></div></li>
+        <li class="step"><div class="step-n">5</div><div><h4>Account Activated</h4><p>Receive your account number & debit card dispatch confirmation</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ INTERNET BANKING ══════ -->
+<section id="ibanking">
+  <div style="position:relative;z-index:1;">
+    <div class="s-label">Service 02</div>
+    <h2 class="s-title s-title-light">Internet Banking</h2>
+    <p class="s-desc s-desc-light">Self-register for Union Bank's online banking portal — no branch visit required.</p>
+    <h3 style="font-family:'Cormorant Garamond',serif;font-size:20px;color:rgba(255,255,255,0.7);margin-bottom:18px;font-style:italic;">What You'll Need</h3>
+    <div class="ib-reqs reveal">
+      <div class="ib-req"><div style="font-size:22px;flex-shrink:0;">💳</div><div><h4>Debit Card</h4><p>Your active Union Bank debit/ATM card</p></div></div>
+      <div class="ib-req"><div style="font-size:22px;flex-shrink:0;">🔐</div><div><h4>Debit Card PIN</h4><p>Your 4-digit ATM PIN</p></div></div>
+      <div class="ib-req"><div style="font-size:22px;flex-shrink:0;">🏦</div><div><h4>Account Number</h4><p>Your Union Bank account number</p></div></div>
+      <div class="ib-req"><div style="font-size:22px;flex-shrink:0;">📧</div><div><h4>Mobile & Email</h4><p>Numbers registered with the bank</p></div></div>
+    </div>
+    <h3 style="font-family:'Cormorant Garamond',serif;font-size:20px;color:rgba(255,255,255,0.7);margin-bottom:18px;font-style:italic;">Choose Your Access Level</h3>
+    <div class="access-grid reveal">
+      <div class="acc-card">
+        <h3>👁️ View Only</h3>
+        <p>Read-only access to check balances, statements, and transaction history without any fund transfer rights.</p>
+        <ul class="acc-feats">
+          <li>Account balance inquiry</li>
+          <li>Statement download (12 months)</li>
+          <li>Transaction history view</li>
+          <li>Fixed deposit details</li>
+        </ul>
+      </div>
+      <div class="acc-card">
+        <h3>⚡ View & Transact</h3>
+        <p>Full internet banking — transfer funds, pay bills, manage FDs, and more with complete digital control.</p>
+        <ul class="acc-feats">
+          <li>NEFT / RTGS / IMPS transfers</li>
+          <li>Bill payments & mobile recharge</li>
+          <li>FD / RD creation & renewal</li>
+          <li>Cheque book requests</li>
+        </ul>
+      </div>
+    </div>
+    <a href="https://www.unionbankonline.bank.in/sso_help_userid.htm" target="_blank" class="btn-primary" style="margin-top:10px;">Register for Internet Banking ↗</a>
+  </div>
+</section>
+
+<!-- ══════ IFSC LOOKUP ══════ -->
+<section id="ifsc">
+  <div class="s-label">Service 03</div>
+  <h2 class="s-title">IFSC Code Lookup</h2>
+  <p class="s-desc">Search by IFSC code to get full branch details, or find IFSC by entering branch name and city.</p>
+  <div class="ifsc-wrap reveal">
+    <div class="search-box">
+      <div class="tabs-sw">
+        <div class="tab-sw active" id="t-ifsc" onclick="ifscTab('ifsc')">Search by IFSC Code</div>
+        <div class="tab-sw" id="t-branch" onclick="ifscTab('branch')">Search by Branch / City</div>
+      </div>
+      <!-- Panel IFSC -->
+      <div id="p-ifsc">
+        <div class="f-grp">
+          <label class="f-lbl">Enter IFSC Code</label>
+          <input class="f-inp" id="ifscInput" type="text" placeholder="e.g. UBIN0531979" maxlength="11" oninput="this.value=this.value.toUpperCase()">
+        </div>
+        <button class="btn-primary" onclick="doIFSC()" id="ifscBtn" style="width:100%;justify-content:center;">Search IFSC Code</button>
+      </div>
+      <!-- Panel Branch -->
+      <div id="p-branch" style="display:none;">
+        <div class="f-grp">
+          <label class="f-lbl">City / Town / Village</label>
+          <input class="f-inp" id="cityInp" type="text" placeholder="e.g. Kurnool, Nandyal, Adoni">
+        </div>
+        <div class="f-grp">
+          <label class="f-lbl">Branch Name (optional)</label>
+          <input class="f-inp" id="branchInp" type="text" placeholder="e.g. Main Branch, Civil Lines">
+        </div>
+        <button class="btn-primary" onclick="doBranchSearch()" id="branchBtn" style="width:100%;justify-content:center;">Find Branch & IFSC</button>
+      </div>
+    </div>
+    <!-- Result -->
+    <div class="ifsc-result" id="ifscResult">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:4px;">
+        <div>
+          <div style="font-size:10px;color:rgba(255,255,255,0.35);letter-spacing:1.2px;text-transform:uppercase;margin-bottom:6px;">IFSC Code</div>
+          <div class="ifsc-code" id="resIFSC">—</div>
+        </div>
+        <button onclick="copyIFSC()" style="background:rgba(201,168,76,0.15);border:1px solid rgba(201,168,76,0.3);color:var(--gold);padding:8px 16px;border-radius:8px;font-size:12px;cursor:pointer;font-family:'Sora',sans-serif;">📋 Copy</button>
+      </div>
+      <div class="ifsc-dg" id="ifscDetails"></div>
+    </div>
+    <div class="err-box" id="ifscErr"></div>
+  </div>
+</section>
+
+<!-- ══════ BALANCE CHECK ══════ -->
+<section id="balance">
+  <div class="s-label">Service 04</div>
+  <h2 class="s-title">Balance Check Methods</h2>
+  <p class="s-desc">Six quick ways to check your Union Bank account balance anytime, anywhere.</p>
+  <div class="bal-grid reveal">
+    <div class="bal-card">
+      <span class="bal-ico">📞</span>
+      <h4>Missed Call</h4>
+      <p>Give a missed call from your registered mobile. Get balance SMS instantly — no internet needed.</p>
+      <div class="bal-tag">09223008586</div>
+    </div>
+    <div class="bal-card">
+      <span class="bal-ico">💻</span>
+      <h4>Internet Banking</h4>
+      <p>Log in at unionbankonline.bank.in to check balance, view statements and full transaction history.</p>
+      <a href="https://www.unionbankonline.bank.in" target="_blank" style="font-size:12px;color:var(--accent);text-decoration:none;display:inline-block;margin-top:4px;">unionbankonline.bank.in ↗</a>
+    </div>
+    <div class="bal-card">
+      <span class="bal-ico">📱</span>
+      <h4>Vyom Mobile App</h4>
+      <p>Download Union Bank's Vyom app on Android or iOS for instant balance, mini-statement and more.</p>
+      <div class="bal-tag">Vyom App</div>
+    </div>
+    <div class="bal-card">
+      <span class="bal-ico">🏧</span>
+      <h4>ATM</h4>
+      <p>Visit any Union Bank ATM. Free balance enquiry on the first 5 transactions each month.</p>
+      <div class="bal-tag">24 × 7</div>
+    </div>
+    <div class="bal-card">
+      <span class="bal-ico">📟</span>
+      <h4>SMS Banking</h4>
+      <p>Send "BAL" to 09223008486 from your registered mobile for an SMS balance alert.</p>
+      <div class="bal-tag">09223008486</div>
+    </div>
+    <div class="bal-card">
+      <span class="bal-ico">📖</span>
+      <h4>Passbook Update</h4>
+      <p>Visit any Union Bank branch counter to update your passbook and get a full printed history.</p>
+      <div class="bal-tag">Branch Visit</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ LOANS & EMI ══════ -->
+<section id="loans">
+  <div class="s-label">Service 05</div>
+  <h2 class="s-title">Loans & EMI Calculator</h2>
+  <p class="s-desc">Compare Union Bank loan products and calculate your monthly EMI in real time.</p>
+  <div class="loans-layout">
+    <div>
+      <div class="loan-list reveal">
+        <div class="loan-row active" onclick="pickLoan(this,8.5,'Home Loan')">
+          <div class="lr-left"><div class="lr-ico">🏠</div><div><div class="lr-name">Home Loan</div><div class="lr-rate">From 8.50% p.a. · Up to 30 years</div></div></div>
+          <div class="lr-arr">▶</div>
+        </div>
+        <div class="loan-row" onclick="pickLoan(this,10.5,'Personal Loan')">
+          <div class="lr-left"><div class="lr-ico">👤</div><div><div class="lr-name">Personal Loan</div><div class="lr-rate">From 10.50% p.a. · Up to 5 years</div></div></div>
+          <div class="lr-arr">▶</div>
+        </div>
+        <div class="loan-row" onclick="pickLoan(this,8.0,'Education Loan')">
+          <div class="lr-left"><div class="lr-ico">🎓</div><div><div class="lr-name">Education Loan</div><div class="lr-rate">From 8.00% p.a. · Up to 15 years</div></div></div>
+          <div class="lr-arr">▶</div>
+        </div>
+        <div class="loan-row" onclick="pickLoan(this,9.0,'Gold Loan')">
+          <div class="lr-left"><div class="lr-ico">🥇</div><div><div class="lr-name">Gold Loan</div><div class="lr-rate">From 9.00% p.a. · Up to 2 years</div></div></div>
+          <div class="lr-arr">▶</div>
+        </div>
+        <div class="loan-row" onclick="pickLoan(this,9.25,'Vehicle Loan')">
+          <div class="lr-left"><div class="lr-ico">🚗</div><div><div class="lr-name">Vehicle Loan</div><div class="lr-rate">From 9.25% p.a. · Up to 7 years</div></div></div>
+          <div class="lr-arr">▶</div>
+        </div>
+        <div class="loan-row" onclick="pickLoan(this,10.0,'MSME / Business Loan')">
+          <div class="lr-left"><div class="lr-ico">🏭</div><div><div class="lr-name">MSME / Business Loan</div><div class="lr-rate">From 10.00% p.a. · Up to 10 years</div></div></div>
+          <div class="lr-arr">▶</div>
+        </div>
+      </div>
+      <a href="https://www.unionbankofindia.bank.in/en/subcatlist/self-service-banking" target="_blank" class="btn-navy" style="margin-top:26px;display:inline-flex;">Apply for a Loan ↗</a>
+    </div>
+    <div>
+      <div class="emi-calc reveal">
+        <h3>EMI Calculator</h3>
+        <div class="sl-grp">
+          <div class="sl-lbl"><span>Loan Amount</span><span class="sl-val" id="dAmt">₹10,00,000</span></div>
+          <input type="range" id="rAmt" min="50000" max="10000000" step="50000" value="1000000" oninput="calcEMI()">
+        </div>
+        <div class="sl-grp">
+          <div class="sl-lbl"><span>Interest Rate</span><span class="sl-val" id="dRate">8.50% p.a.</span></div>
+          <input type="range" id="rRate" min="5" max="20" step="0.25" value="8.5" oninput="calcEMI()">
+        </div>
+        <div class="sl-grp">
+          <div class="sl-lbl"><span>Tenure</span><span class="sl-val" id="dTen">10 Years</span></div>
+          <input type="range" id="rTen" min="1" max="30" step="1" value="10" oninput="calcEMI()">
+        </div>
+        <div class="emi-out">
+          <div class="emi-val" id="emiVal">₹12,399</div>
+          <div class="emi-lbl">Monthly EMI</div>
+          <div class="emi-bk">
+            <div class="emi-bk-i"><div class="bk-k">Total Interest</div><div class="bk-v" id="emiInt">₹4,87,878</div></div>
+            <div class="emi-bk-i"><div class="bk-k">Total Payment</div><div class="bk-v" id="emiTot">₹14,87,878</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ BRANCHES ══════ -->
+<section id="branches">
+  <div style="position:relative;z-index:1;">
+    <div class="s-label">Service 06</div>
+    <h2 class="s-title s-title-light">Branches & ATMs</h2>
+    <p class="s-desc s-desc-light">Union Bank branches and ATMs across Kurnool district and nearby areas in Andhra Pradesh.</p>
+    <div class="branch-srch">
+      <input class="f-inp" id="bSearch" type="text" placeholder="Search by city, area or branch name…" oninput="filterBr()">
+      <button class="btn-primary" onclick="filterBr()">🔍</button>
+    </div>
+    <div class="br-grid reveal" id="brGrid"></div>
+  </div>
+</section>
+
+<!-- ══════ CTA STRIP ══════ -->
+<div class="cta-strip">
+  <h2>Need Help? Reach Us Directly</h2>
+  <p>Union Bank customer support is available 24/7 for all your banking queries and assistance.</p>
+  <div class="cta-btns">
+    <div class="phone-chip">📞 Toll Free: 1800-222-244</div>
+    <div class="phone-chip">📞 Alternate: 080-61817110</div>
+    <a href="https://www.unionbankofindia.bank.in" target="_blank" class="btn-primary">Visit Official Website ↗</a>
+  </div>
+</div>
+
+<!-- ══════ FOOTER ══════ -->
+<footer>
+  <div class="ft-grid">
+    <div class="ft-brand">
+      <div class="nav-logo">
+        <div class="logo-mark">UB</div>
+        <div><div class="brand-name">Union Bank of India</div><div class="brand-sub">Services Guide</div></div>
+      </div>
+      <p>An informational guide to Union Bank of India services for customers in Kurnool and Andhra Pradesh. For official services, always visit the bank's official website.</p>
+    </div>
+    <div class="ft-col">
+      <h4>Quick Access</h4>
+      <ul>
+        <li><a href="#account">Open Account</a></li>
+        <li><a href="#ibanking">Internet Banking</a></li>
+        <li><a href="#ifsc">IFSC Lookup</a></li>
+        <li><a href="#balance">Balance Check</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Balance Check</h4>
+      <ul>
+        <li><a href="tel:09223008586">Missed Call Banking</a></li>
+        <li><a href="#">SMS: 09223008486</a></li>
+        <li><a href="#">Vyom Mobile App</a></li>
+        <li><a href="https://www.unionbankonline.bank.in" target="_blank">Internet Banking ↗</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Official Links</h4>
+      <ul>
+        <li><a href="https://www.unionbankofindia.bank.in" target="_blank">Official Website ↗</a></li>
+        <li><a href="https://www.unionbankonline.bank.in" target="_blank">Net Banking ↗</a></li>
+        <li><a href="tel:18002222244">Toll Free: 1800-222-244</a></li>
+        <li><a href="#">Locate a Branch</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <p>© 2025 Union Bank of India Services Guide · Kurnool, Andhra Pradesh</p>
+    <p>Informational guide only · Not an official bank website</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<!-- ══════ JAVASCRIPT BACKEND LOGIC ══════ -->
+<script>
+// ─── SERVICE TAB NAV ───
+function srvTab(el, target) {
+  document.querySelectorAll('.srv-tab').forEach(t => t.classList.remove('active'));
+  el.classList.add('active');
+  document.querySelector(target).scrollIntoView({ behavior: 'smooth' });
+}
+
+// Active tab on scroll
+const SEC_IDS = ['services','account','ibanking','ifsc','balance','loans','branches'];
+window.addEventListener('scroll', () => {
+  let cur = '';
+  SEC_IDS.forEach(id => {
+    const el = document.getElementById(id);
+    if (el && window.scrollY + 200 >= el.offsetTop) cur = id;
+  });
+  document.querySelectorAll('.srv-tab').forEach((t, i) => {
+    t.classList.toggle('active', i === SEC_IDS.indexOf(cur));
+  });
+}, { passive: true });
+
+// ─── SCROLL REVEAL ───
+const ro = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
+
+// ─── IFSC LOOKUP TABS ───
+function ifscTab(which) {
+  ['ifsc','branch'].forEach(k => {
+    document.getElementById('t-'+k).classList.toggle('active', k === which);
+    document.getElementById('p-'+k).style.display = k === which ? 'block' : 'none';
+  });
+  document.getElementById('ifscResult').classList.remove('show');
+  document.getElementById('ifscErr').style.display = 'none';
+}
+
+// ─── IFSC CODE SEARCH (Razorpay free API) ───
+async function doIFSC() {
+  const code = document.getElementById('ifscInput').value.trim().toUpperCase();
+  if (code.length < 8) { toast('⚠️ Enter a valid IFSC code'); return; }
+  const btn = document.getElementById('ifscBtn');
+  btn.innerHTML = '<span class="spinner"></span> Fetching...';
+  btn.disabled = true;
+  document.getElementById('ifscErr').style.display = 'none';
+  document.getElementById('ifscResult').classList.remove('show');
+  try {
+    const r = await fetch(`https://ifsc.razorpay.com/${code}`);
+    if (!r.ok) throw new Error('Not found');
+    const d = await r.json();
+    renderIFSC(d);
+    toast('✅ Branch details found!');
+  } catch {
+    showErr(`❌ IFSC code "${code}" not found. Please double-check and try again.`);
+  }
+  btn.innerHTML = 'Search IFSC Code'; btn.disabled = false;
+}
+
+function renderIFSC(d) {
+  document.getElementById('resIFSC').textContent = d.IFSC || '—';
+  document.getElementById('ifscDetails').innerHTML = `
+    <div class="ifsc-d"><div class="k">Bank</div><div class="v">${d.BANK||'—'}</div></div>
+    <div class="ifsc-d"><div class="k">Branch</div><div class="v">${d.BRANCH||'—'}</div></div>
+    <div class="ifsc-d"><div class="k">City</div><div class="v">${d.CITY||'—'}</div></div>
+    <div class="ifsc-d"><div class="k">District</div><div class="v">${d.DISTRICT||'—'}</div></div>
+    <div class="ifsc-d"><div class="k">State</div><div class="v">${d.STATE||'—'}</div></div>
+    <div class="ifsc-d"><div class="k">MICR</div><div class="v">${d.MICR||'—'}</div></div>
+    <div class="ifsc-d" style="grid-column:1/-1"><div class="k">Address</div><div class="v">${d.ADDRESS||'—'}</div></div>
+    <div class="ifsc-d"><div class="k">Phone</div><div class="v">${d.CONTACT||'—'}</div></div>
+    <div class="ifsc-d"><div class="k">NEFT / RTGS</div><div class="v">${d.NEFT?'✓ Yes':'✗ No'} / ${d.RTGS?'✓ Yes':'✗ No'}</div></div>
+  `;
+  document.getElementById('ifscResult').classList.add('show');
+}
+
+function copyIFSC() {
+  const code = document.getElementById('resIFSC').textContent;
+  navigator.clipboard.writeText(code).then(() => toast('📋 IFSC code copied!'));
+}
+
+// ─── BRANCH/CITY SEARCH (Anthropic API powered) ───
+async function doBranchSearch() {
+  const city = document.getElementById('cityInp').value.trim();
+  const branch = document.getElementById('branchInp').value.trim();
+  if (!city) { toast('⚠️ Please enter a city or town name'); return; }
+  const btn = document.getElementById('branchBtn');
+  btn.innerHTML = '<span class="spinner"></span> Searching...';
+  btn.disabled = true;
+  document.getElementById('ifscErr').style.display = 'none';
+  document.getElementById('ifscResult').classList.remove('show');
+  const q = branch ? `${branch}, ${city}` : city;
+  try {
+    const res = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: 'claude-sonnet-4-20250514',
+        max_tokens: 1000,
+        system: `You are a Union Bank of India IFSC database assistant. Respond ONLY with valid JSON (no markdown, no backticks, no extra text):
+{"IFSC":"UBIN0XXXXXX","BANK":"Union Bank of India","BRANCH":"Branch Name","CITY":"City","DISTRICT":"District","STATE":"State","ADDRESS":"Address if known","CONTACT":"Phone if known","NEFT":true,"RTGS":true,"note":"short note if estimated or uncertain"}
+If you know the correct IFSC, provide it. If uncertain, give your best estimate based on Union Bank patterns and add a note.`,
+        messages: [{ role: 'user', content: `Find IFSC code for Union Bank of India branch at: ${q}` }]
+      })
+    });
+    const data = await res.json();
+    const raw = data.content.map(b => b.text || '').join('');
+    const parsed = JSON.parse(raw.replace(/```json|```/g,'').trim());
+    document.getElementById('resIFSC').textContent = parsed.IFSC || '—';
+    document.getElementById('ifscDetails').innerHTML = `
+      <div class="ifsc-d"><div class="k">Bank</div><div class="v">${parsed.BANK||'Union Bank of India'}</div></div>
+      <div class="ifsc-d"><div class="k">Branch</div><div class="v">${parsed.BRANCH||q}</div></div>
+      <div class="ifsc-d"><div class="k">City</div><div class="v">${parsed.CITY||city}</div></div>
+      <div class="ifsc-d"><div class="k">State</div><div class="v">${parsed.STATE||'—'}</div></div>
+      ${parsed.ADDRESS?`<div class="ifsc-d" style="grid-column:1/-1"><div class="k">Address</div><div class="v">${parsed.ADDRESS}</div></div>`:''}
+      ${parsed.note?`<div class="ifsc-d" style="grid-column:1/-1;background:rgba(201,168,76,0.1)"><div class="k">Note</div><div class="v" style="color:var(--gold);font-size:12px;">${parsed.note}</div></div>`:''}
+    `;
+    document.getElementById('ifscResult').classList.add('show');
+    toast('✅ Please verify result on the official Union Bank website.');
+  } catch {
+    showErr('❌ Could not fetch results. Try entering the IFSC code directly in the first tab.');
+  }
+  btn.innerHTML = 'Find Branch & IFSC'; btn.disabled = false;
+}
+
+function showErr(msg) {
+  const e = document.getElementById('ifscErr');
+  e.textContent = msg; e.style.display = 'block';
+}
+
+// Enter key
+document.getElementById('ifscInput').addEventListener('keydown', e => { if (e.key==='Enter') doIFSC(); });
+
+// ─── EMI CALCULATOR ───
+function inr(n) { return '₹' + Math.round(n).toLocaleString('en-IN'); }
+
+function calcEMI() {
+  const P = +document.getElementById('rAmt').value;
+  const r = +document.getElementById('rRate').value;
+  const t = +document.getElementById('rTen').value;
+  document.getElementById('dAmt').textContent = inr(P);
+  document.getElementById('dRate').textContent = r.toFixed(2) + '% p.a.';
+  document.getElementById('dTen').textContent = t + ' Year' + (t>1?'s':'');
+  const mr = r / 1200, n = t * 12;
+  const emi = P * mr * Math.pow(1+mr,n) / (Math.pow(1+mr,n)-1);
+  const tot = emi * n;
+  document.getElementById('emiVal').textContent = inr(emi);
+  document.getElementById('emiInt').textContent = inr(tot-P);
+  document.getElementById('emiTot').textContent = inr(tot);
+}
+calcEMI();
+
+function pickLoan(el, rate, name) {
+  document.querySelectorAll('.loan-row').forEach(r => r.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('rRate').value = rate;
+  calcEMI();
+}
+
+// ─── BRANCHES DATA ───
+const BRANCHES = [
+  { name:'Union Bank of India – Kurnool Main', type:'branch', addr:'Budvel Road, Kurnool, Andhra Pradesh 518001', hrs:'Mon–Fri: 10:00 AM – 4:00 PM', ifsc:'UBIN0531979', open:true },
+  { name:'Union Bank of India ATM – Kurnool Bus Stand', type:'atm', addr:'Near APSRTC Bus Stand, Kurnool, AP', hrs:'Open 24 × 7', ifsc:'UBIN0531979', open:true },
+  { name:'Union Bank of India – Nandyal', type:'branch', addr:'Station Road, Nandyal, Kurnool Dist 518501', hrs:'Mon–Fri: 10:00 AM – 4:00 PM', ifsc:'UBIN0531960', open:true },
+  { name:'Union Bank of India – Adoni', type:'branch', addr:'Main Road, Adoni, Kurnool Dist 518301', hrs:'Mon–Fri: 10:00 AM – 4:00 PM', ifsc:'UBIN0531987', open:true },
+  { name:'Union Bank of India ATM – Nandyal', type:'atm', addr:'Town Centre, Nandyal, Kurnool District', hrs:'Open 24 × 7', ifsc:'UBIN0531960', open:true },
+  { name:'Union Bank of India – Dhone', type:'branch', addr:'Dhone Town, Kurnool Dist 518222', hrs:'Mon–Fri: 10:00 AM – 4:00 PM', ifsc:'UBIN0531995', open:true },
+  { name:'Union Bank of India – Atmakur', type:'branch', addr:'Atmakur, Kurnool Dist 518422', hrs:'Mon–Fri: 10:00 AM – 4:00 PM', ifsc:'UBIN0532001', open:true },
+  { name:'Union Bank of India ATM – Adoni', type:'atm', addr:'Adoni Town, Kurnool District', hrs:'Open 24 × 7', ifsc:'UBIN0531987', open:true },
+  { name:'Union Bank of India – Allagadda', type:'branch', addr:'Allagadda, Kurnool Dist 518543', hrs:'Mon–Fri: 10:00 AM – 4:00 PM', ifsc:'UBIN0532010', open:true },
+  { name:'Union Bank of India – Pattikonda', type:'branch', addr:'Pattikonda, Kurnool Dist 518380', hrs:'Mon–Fri: 10:00 AM – 4:00 PM', ifsc:'UBIN0532028', open:true },
+  { name:'Union Bank of India – Kurnool Camp Road', type:'branch', addr:'Camp Road, Kurnool, AP 518001', hrs:'Mon–Fri: 10:00 AM – 4:00 PM', ifsc:'UBIN0531980', open:true },
+  { name:'Union Bank of India – Yemmiganur', type:'branch', addr:'Yemmiganur, Kurnool Dist 518360', hrs:'Mon–Fri: 10:00 AM – 4:00 PM', ifsc:'UBIN0532036', open:true },
+];
+
+function renderBr(data) {
+  document.getElementById('brGrid').innerHTML = data.length
+    ? data.map(b => `
+      <div class="br-card">
+        <div class="br-card-top">
+          <div class="br-badge ${b.type}">${b.type==='atm'?'🏧 ATM':'🏦 Branch'}</div>
+          ${b.open?'<div class="br-open"><span style="font-size:8px;">●</span> Open</div>':''}
+        </div>
+        <div class="br-name">${b.name}</div>
+        <div class="br-addr">📍 ${b.addr}</div>
+        <div class="br-hrs">🕐 ${b.hrs}</div>
+        <div class="br-ifsc">IFSC: ${b.ifsc}</div>
+      </div>`).join('')
+    : `<div style="color:rgba(255,255,255,0.35);font-size:14px;padding:20px 0;grid-column:1/-1;">No branches found. Try a different search term.</div>`;
+}
+
+function filterBr() {
+  const q = document.getElementById('bSearch').value.toLowerCase();
+  renderBr(q ? BRANCHES.filter(b => b.name.toLowerCase().includes(q) || b.addr.toLowerCase().includes(q)) : BRANCHES);
+}
+renderBr(BRANCHES);
+
+// ─── TOAST ───
+function toast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 3200);
+}
+</script>
+</body>
+</html>
